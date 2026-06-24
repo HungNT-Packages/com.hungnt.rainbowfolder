@@ -1,14 +1,12 @@
 {
-  "name": "com.hungnt.rainbowfolder",
-  "displayName": "com.hungnt.rainbowfolder",
-  "version": "2.4.3",
+  "name": "com.hungnt.thirdparty.rainbowfolder",
+  "displayName": "HungNT 3rd-party: Rainbow Folders",
+  "version": "2.4.1",
   "unity": "2022.3",
-  "description": "Borodar Rainbow Folders plugin (bundle version matches embedded RainbowFolders 2.4.1 — see QuickStart/pdf ref in DLL). Layout: Runtime/Plugins/Borodar for copying back to Assets/Plugins/Borodar.",
-  "dependencies": {},
-  "keywords": [],
+  "description": "Wrapper Rainbow Folders 2 (Borodar) — tô màu/icon folder trong Project window.",
   "author": {
     "name": "HungNT",
     "url": "https://github.com/HungNT-UPM"
   },
-  "license": "See plugin NOTICES.txt and Asset Store licence"
+  "documentationUrl": "https://assetstore.unity.com/packages/tools/utilities/rainbow-folders-2-143526"
 }

@@ -1,16 +1,24 @@
-# HungNT Rainbow Folders (`com.hungnt.rainbowfolder`)
+# HungNT 3rd-party: Rainbow Folders
 
-Plugin editor **Rainbow Folders** (Borodar) — tô màu / icon folder trong Project window.
+Asset gốc: [Rainbow Folders 2 (Borodar)](https://assetstore.unity.com/packages/tools/utilities/rainbow-folders-2-143526)
 
-> **License Asset Store** — không có trên OpenUPM.
+## Cài đặt
 
-## Sử dụng
+Thêm vào `Packages/manifest.json`:
 
-1. Import package (UPM hoặc copy plugin Borodar vào `Assets/Plugins/Borodar` nếu dùng layout legacy).
-2. Right-click folder trong Project → **Rainbow Folders** → chọn màu / preset.
+```json
+"com.hungnt.thirdparty.rainbowfolder": "https://github.com/HungNT-UPM/com.hungnt.thirdparty.rainbowfolder.git"
+```
 
-Chỉ chạy trong **Unity Editor** — không ảnh hưởng build runtime.
+Hoặc Package Manager → **Add package from git URL...**:
 
-## Tài liệu
+```
+https://github.com/HungNT-UPM/com.hungnt.thirdparty.rainbowfolder.git
+```
 
-QuickStart / PDF trong plugin gốc Borodar (`NOTICES.txt`).
+## Note
+
+- Plugin **Editor-only** — không ảnh hưởng build runtime. Ship dưới dạng `RainbowFolders.dll` (PluginImporter chỉ bật platform Editor).
+- Giữ nguyên namespace asset gốc: `Borodar.RainbowFolders`.
+- Layout giữ nguyên cấu trúc gốc `Plugins/Borodar/RainbowFolders` (asset gốc copy vào `Assets/Plugins/Borodar`).
+- Dùng: right-click folder trong Project window → **Rainbow Folders** → chọn màu / icon / preset.
